@@ -25,4 +25,4 @@ functions of class Graph_Algo:
 - BFS(node_data n)
 
         this method is our algorithm BFS that mark all the nodes he went through and there and keep for each node what is the shortest distance.
-        return map that contains the fathers
+        return map that contains the fathers(path to the dest node)
