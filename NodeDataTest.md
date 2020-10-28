@@ -1,0 +1,1 @@
+NodeDataTest is class of our tests on our methods in the NodeData class
